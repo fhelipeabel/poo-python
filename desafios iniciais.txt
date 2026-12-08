@@ -1,0 +1,54 @@
+011. [C] Notificação
+012. [A] Instanciar
+013. [B] Métodos
+014. [D] Estado
+015. 1 - Concreto | 2 - Abstrato
+
+=============================================================================================
+
+1. Cliente
+
+	Atributos:
+		+ Valor de mensalidade
+		+ Produto contratado
+		+ Data da contratação
+		+ Nível de satisfação
+
+	Métodos:
+		+ Cancelar()
+		+ Reclamar()
+		+ Contratar mais produtos()
+		+ Atrasar o pagamento()
+
+	Estado atual do cliente João:
+		- Paga R$ 99,90
+		- Plano Alfa contratado
+		- Contratou em 01/12/2026
+		- Cliente muito satisfeito
+		- Cancelando por insatisfação
+
+=============================================================================================
+
+2. Exercício
+
+	Atributos:
+		+ GrupoMuscular
+		+ Series
+		+ Repetições
+		+ Carga
+		+ TempoDescanso
+		+ Dificulade
+
+	Métodos:
+		+ Iniciar()
+		+ Pausar()
+		+ FinalizarSerie()
+		+ Concluir()
+		+ AumentarCarga()
+
+	Estado atual do Exercício Supino
+		- Nome: "Supino Reto com Barra"
+		- GrupoMuscular: Peitoral
+		- RepeticoesMeta: 10
+		- RepeticoesFeitasNaSerie: 10
+		- Status: "Em descanso"
