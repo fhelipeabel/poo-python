@@ -1,4 +1,3 @@
-from contextlib import ContextDecorator
 from rich import print
 from rich.panel import Panel
 
@@ -24,10 +23,11 @@ class ControleRemoto:
                 self.canal_atual += 1
 
     def canal_menos(self):
-        if self.canal_atual ==  ControleRemoto.canal_min:
-            self.canal_atual = ControleRemoto.canal_max
-        else:
-            self.canal_atual -= 1
+        if self.ligado:
+            if self.canal_atual ==  ControleRemoto.canal_min:
+                self.canal_atual = ControleRemoto.canal_max
+            else:
+                self.canal_atual -= 1
 
     def volume_mais(self):
         if self.ligado:
