@@ -1,5 +1,6 @@
 from cafeteria import *
 
+
 def main():
     bebida = Leite()
     bebida.preparar()
